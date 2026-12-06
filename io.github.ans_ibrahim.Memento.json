@@ -20,8 +20,8 @@
                 {
                     "type" : "git",
                     "url" : "https://github.com/ans-ibrahim/Memento.git",
-                    "commit" : "a177fd80d0fb7f57fe898bd0ad722511da749a75",
-                    "tag" : "v1.3.1"
+                    "commit" : "be984b87157f19f076333170a152d1d1b8bce904",
+                    "tag" : "v1.3.2"
                 }
             ]
         }
